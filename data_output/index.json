@@ -8255,6 +8255,170 @@
     },
     {
       "meta": {
+        "id": "provisio",
+        "title": "PROVISIO",
+        "description": "Poliovirus datasets (PV1, PV2, PV3)",
+        "color": "#E6F1FA",
+        "maintainers": [
+          {
+            "name": "Alejandra Gonzalez-Sanchez, Keno Strotjohann, Emma B. Hodcroft",
+            "url": "https://eve-lab.org"
+          }
+        ],
+        "urls": [
+          {
+            "name": "source",
+            "url": "https://github.com/hodcroftlab/nextclade_data"
+          },
+          {
+            "name": "contact",
+            "url": "https://github.com/hodcroftlab/nextclade_data/issues"
+          }
+        ]
+      },
+      "datasets": [
+        {
+          "path": "provisio/pv1",
+          "attributes": {
+            "name": "Poliovirus 1",
+            "reference name": "Sabin 1",
+            "reference accession": "AY184219.1"
+          },
+          "files": {
+            "reference": "reference.fasta",
+            "pathogenJson": "pathogen.json",
+            "genomeAnnotation": "genome_annotation.gff3",
+            "treeJson": "tree.json",
+            "examples": "sequences.fasta",
+            "readme": "README.md",
+            "changelog": "CHANGELOG.md"
+          },
+          "capabilities": {
+            "clades": 6,
+            "qc": [
+              "frameShifts",
+              "missingData",
+              "mixedSites",
+              "privateMutations",
+              "stopCodons",
+              "snpClusters"
+            ],
+            "other": [
+              "mutLabels"
+            ]
+          },
+          "versions": [
+            {
+              "tag": "unreleased",
+              "compatibility": {
+                "cli": "3.0.0-alpha.0",
+                "web": "3.0.0-alpha.0"
+              }
+            }
+          ],
+          "version": {
+            "tag": "unreleased",
+            "compatibility": {
+              "cli": "3.0.0-alpha.0",
+              "web": "3.0.0-alpha.0"
+            }
+          }
+        },
+        {
+          "path": "provisio/pv2",
+          "attributes": {
+            "name": "Poliovirus 2",
+            "reference name": "Sabin 2",
+            "reference accession": "AY184220.1"
+          },
+          "files": {
+            "reference": "reference.fasta",
+            "pathogenJson": "pathogen.json",
+            "genomeAnnotation": "genome_annotation.gff3",
+            "treeJson": "tree.json",
+            "examples": "sequences.fasta",
+            "readme": "README.md",
+            "changelog": "CHANGELOG.md"
+          },
+          "capabilities": {
+            "clades": 6,
+            "qc": [
+              "frameShifts",
+              "missingData",
+              "mixedSites",
+              "privateMutations",
+              "stopCodons",
+              "snpClusters"
+            ]
+          },
+          "versions": [
+            {
+              "tag": "unreleased",
+              "compatibility": {
+                "cli": "3.0.0-alpha.0",
+                "web": "3.0.0-alpha.0"
+              }
+            }
+          ],
+          "version": {
+            "tag": "unreleased",
+            "compatibility": {
+              "cli": "3.0.0-alpha.0",
+              "web": "3.0.0-alpha.0"
+            }
+          }
+        },
+        {
+          "path": "provisio/pv3",
+          "attributes": {
+            "name": "Poliovirus 3",
+            "reference name": "Sabin 3",
+            "reference accession": "AY184221.1"
+          },
+          "files": {
+            "reference": "reference.fasta",
+            "pathogenJson": "pathogen.json",
+            "genomeAnnotation": "genome_annotation.gff3",
+            "treeJson": "tree.json",
+            "examples": "sequences.fasta",
+            "readme": "README.md",
+            "changelog": "CHANGELOG.md"
+          },
+          "capabilities": {
+            "clades": 6,
+            "qc": [
+              "frameShifts",
+              "missingData",
+              "mixedSites",
+              "privateMutations",
+              "stopCodons",
+              "snpClusters"
+            ],
+            "other": [
+              "mutLabels"
+            ]
+          },
+          "versions": [
+            {
+              "tag": "unreleased",
+              "compatibility": {
+                "cli": "3.0.0-alpha.0",
+                "web": "3.0.0-alpha.0"
+              }
+            }
+          ],
+          "version": {
+            "tag": "unreleased",
+            "compatibility": {
+              "cli": "3.0.0-alpha.0",
+              "web": "3.0.0-alpha.0"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "meta": {
         "id": "community",
         "title": "Community",
         "description": "Set of datasets provided by community members",

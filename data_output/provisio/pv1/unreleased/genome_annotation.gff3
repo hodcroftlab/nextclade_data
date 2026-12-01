@@ -1,0 +1,19 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region AY184219.1 1 7441
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=12080
+AY184219.1	Genbank	region	1	7441	.	+	.	ID=AY184219.1:1..7441;Dbxref=taxon:12080;gbkey=Src;mol_type=mRNA;note=attenuated live vaccine strain;old-name=Poliovirus type 1;strain=Sabin 1
+AY184219.1	Genbank	region	1	1	.	+	.	ID=id-AY184219.1:1..1;Note=VPg attachment site;gbkey=Site
+AY184219.1	Genbank	region	4458	4485	.	+	.	ID=id-AY184219.1:4458..4485;Note=CRE element%3B conserved region;gbkey=misc_signal
+AY184219.1	Genbank	CDS	743	949	.	+	.	Name=VP4;product=VP4;gbkey=Prot;ID=id-AAN85442.1:1..69
+AY184219.1	Genbank	CDS	950	1765	.	+	.	Name=VP2;product=VP2;gbkey=Prot;ID=id-AAN85442.1:70..341
+AY184219.1	Genbank	CDS	1766	2479	.	+	.	Name=VP3;product=VP3;gbkey=Prot;ID=id-AAN85442.1:342..579
+AY184219.1	Genbank	CDS	2480	3385	.	+	.	Name=VP1;product=VP1;gbkey=Prot;ID=id-AAN85442.1:580..881
+AY184219.1	Genbank	CDS	3386	3832	.	+	.	Name=2A;product=2A;gbkey=Prot;ID=id-AAN85442.1:882..1030
+AY184219.1	Genbank	CDS	3833	4123	.	+	.	Name=2B;product=2B;gbkey=Prot;ID=id-AAN85442.1:1031..1127
+AY184219.1	Genbank	CDS	4124	5110	.	+	.	Name=2C;product=2C;gbkey=Prot;ID=id-AAN85442.1:1128..1456
+AY184219.1	Genbank	CDS	5111	5371	.	+	.	Name=3A;product=3A;gbkey=Prot;ID=id-AAN85442.1:1457..1543
+AY184219.1	Genbank	CDS	5372	5437	.	+	.	Name=3B;product=3B;gbkey=Prot;ID=id-AAN85442.1:1544..1565
+AY184219.1	Genbank	CDS	5438	5986	.	+	.	Name=3C;product=3C;gbkey=Prot;ID=id-AAN85442.1:1566..1748
+AY184219.1	Genbank	CDS	5987	7369	.	+	.	Name=3D;product=3D;gbkey=Prot;ID=id-AAN85442.1:1749..2209
