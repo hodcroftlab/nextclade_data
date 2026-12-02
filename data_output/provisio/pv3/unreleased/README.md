@@ -9,8 +9,6 @@
 | path                 | `provisio/pv3`                                                                 |
 | origin classification    |  Sabin-like/VDPV or WPV                                                                |
 
-# REVISE!!!
-
 ## Scope of this dataset
 
 Based on the full genome sequence, this dataset uses the Sabin strain ([AY184221.1](https://www.ncbi.nlm.nih.gov/nuccore/AY184221.1)) as reference genome. It provides a framework for quality control, clade assignment, and mutation calling. The tree is rooted using the Sabin 1 [AY184219.1](https://www.ncbi.nlm.nih.gov/nuccore/AY184219.1) and Sabin 2 [AY184220.1](https://www.ncbi.nlm.nih.gov/nuccore/AY184220.1) vaccine strains and an inferred EV-C sequence as outgroup. The dataset is meant for classifying PV3 sequences by origin (Sabin-like/VDPV or WPV), mutation analysis, quality control, and phylogenetic placement.
