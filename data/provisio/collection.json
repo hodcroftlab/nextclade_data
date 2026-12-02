@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "id": "provisio",
+    "title": "provisio",
+    "description": "Poliovirus datasets (PV1, PV2, PV3)",
+    "color": "#FFD514",
+    "maintainers": [
+      {
+        "name": "Alejandra Gonzalez-Sanchez, Keno Strotjohann, Emma B. Hodcroft",
+        "url": "https://eve-lab.org"
+      }
+    ],
+    "urls": [
+      {
+        "name": "source",
+        "url": "https://github.com/hodcroftlab/nextclade_data"
+      },
+      {
+        "name": "contact",
+        "url": "https://github.com/hodcroftlab/nextclade_data/issues"
+      }
+    ]
+  },
+  "dataset_order": [
+    "provisio/pv1",
+    "provisio/pv2",
+    "provisio/pv3"
+  ]
+}
