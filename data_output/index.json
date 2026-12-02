@@ -8256,9 +8256,9 @@
     {
       "meta": {
         "id": "provisio",
-        "title": "PROVISIO",
+        "title": "provisio",
         "description": "Poliovirus datasets (PV1, PV2, PV3)",
-        "color": "#E6F1FA",
+        "color": "#FFD514",
         "maintainers": [
           {
             "name": "Alejandra Gonzalez-Sanchez, Keno Strotjohann, Emma B. Hodcroft",
